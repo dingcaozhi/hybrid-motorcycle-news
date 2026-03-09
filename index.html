@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>混动摩托车 - 最新动态与新闻</title>
+    <title>AR眼镜 - 最新动态与行业新闻</title>
     <style>
         * {
             margin: 0;
@@ -13,7 +13,7 @@
         
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
             min-height: 100vh;
             padding: 20px;
         }
@@ -40,6 +40,31 @@
             opacity: 0.9;
         }
         
+        .stats-bar {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+        
+        .stat-item {
+            text-align: center;
+            color: white;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #00d4ff;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-top: 5px;
+        }
+        
         .news-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
@@ -48,10 +73,10 @@
         }
         
         .news-card {
-            background: white;
+            background: rgba(255, 255, 255, 0.95);
             border-radius: 16px;
             overflow: hidden;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
             transition: transform 0.3s ease, box-shadow 0.3s ease;
             cursor: pointer;
             text-decoration: none;
@@ -61,19 +86,19 @@
         
         .news-card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+            box-shadow: 0 15px 50px rgba(0,0,0,0.4);
         }
         
         .news-header {
             padding: 20px;
-            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
         }
         
         .news-source {
             display: inline-block;
             padding: 4px 12px;
-            background: #667eea;
-            color: white;
+            background: rgba(255,255,255,0.2);
             border-radius: 20px;
             font-size: 0.75rem;
             font-weight: 600;
@@ -83,9 +108,7 @@
         .news-title {
             font-size: 1.1rem;
             font-weight: 600;
-            color: #333;
             line-height: 1.4;
-            margin-bottom: 10px;
         }
         
         .news-body {
@@ -93,7 +116,7 @@
         }
         
         .news-summary {
-            color: #666;
+            color: #555;
             font-size: 0.9rem;
             line-height: 1.6;
             margin-bottom: 15px;
@@ -106,7 +129,7 @@
             padding-top: 15px;
             border-top: 1px solid #eee;
             font-size: 0.8rem;
-            color: #999;
+            color: #888;
         }
         
         .read-more {
@@ -115,11 +138,11 @@
         }
         
         .highlight-section {
-            background: white;
+            background: rgba(255, 255, 255, 0.95);
             border-radius: 16px;
             padding: 30px;
             margin: 30px 0;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
         }
         
         .highlight-section h2 {
@@ -142,7 +165,7 @@
             margin: 8px 0;
         }
         
-        .brand-tag {
+        .trend-tag {
             display: inline-block;
             padding: 2px 8px;
             border-radius: 4px;
@@ -151,10 +174,9 @@
             margin-right: 5px;
         }
         
-        .kawasaki { background: #00a651; color: white; }
-        .yamaha { background: #003399; color: white; }
-        .honda { background: #cc0000; color: white; }
-        .bmw { background: #0066b1; color: white; }
+        .growth { background: #00c853; color: white; }
+        .tech { background: #2979ff; color: white; }
+        .market { background: #ff9100; color: white; }
         
         footer {
             text-align: center;
@@ -168,6 +190,14 @@
                 font-size: 1.8rem;
             }
             
+            .stats-bar {
+                gap: 20px;
+            }
+            
+            .stat-number {
+                font-size: 1.5rem;
+            }
+            
             .news-grid {
                 grid-template-columns: 1fr;
             }
@@ -177,131 +207,151 @@
 <body>
     <div class="container">
         <header>
-            <h1>🏍️ 混动摩托车</h1>
+            <h1>👓 AR眼镜</h1>
             <p>最新动态与行业新闻 - 2026年3月</p>
         </header>
         
+        <div class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-number">870万</div>
+                <div class="stat-label">2025年全球AI眼镜出货量</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">+322%</div>
+                <div class="stat-label">同比增长</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">145.4万</div>
+                <div class="stat-label">2025年中国市场销量</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">+211%</div>
+                <div class="stat-label">中国市场增长</div>
+            </div>
+        </div>
+        
         <div class="highlight-section">
-            <h2>📊 行业概览</h2>
+            <h2>📊 市场概览</h2>
             <div class="highlight-content">
-                <p>2026年摩托车行业全面迈向混动化，日系三大厂商（川崎、本田、雅马哈）纷纷布局混合动力技术：</p>
+                <p>2025-2026年，AR眼镜市场迎来爆发式增长，成为科技行业最热门赛道之一：</p>
                 <ul>
-                    <li><strong>川崎</strong>：Ninja 7 Hybrid 开创并联混动先河，具备数公里纯电续航能力</li>
-                    <li><strong>雅马哈</strong>：SPHEV 技术布局轻混至中轻混市场，兼容串联与并联模式</li>
-                    <li><strong>本田</strong>：加速中大排量混动化研发，推动城市与休闲骑行车型电动化</li>
+                    <li><strong>全球市场：</strong>2025年全球AI眼镜出货量达870万台，同比暴增322%</li>
+                    <li><strong>中国市场：</strong>智能眼镜销量达145.4万台，同比增长211%</li>
+                    <li><strong>市场格局：</strong>Meta占据绝对领先地位，市场份额达85.2%</li>
+                    <li><strong>产品形态：</strong>AR眼镜、音频眼镜、拍摄眼镜三大细分赛道均快速增长</li>
+                    <li><strong>2026预测：</strong>全球智能眼镜出货量预计突破2368.7万台</li>
                 </ul>
-                <p style="margin-top: 15px;">混动技术旨在兼顾燃油动力与低速电驱的环保与高效率，预计在未来两三年内成为主流技术方案。</p>
             </div>
         </div>
         
         <div class="news-grid">
-            <a href="https://m.58moto.com/news/11325824" target="_blank" class="news-card">
-                <div class="news-header">
-                    <span class="news-source">摩托范</span>
-                    <h3 class="news-title">从汽车杀到两轮战场！本田已拥有适合摩托车的完美混合动力系统</h3>
-                </div>
-                <div class="news-body">
-                    <p class="news-summary">全球头部摩托车制造商已纷纷布局电动化，川崎推出两款混动与两款电动摩托车；本田展示多款接近量产的电动概念车及踏板车产品线；雅马哈也在踏板车基础上，积极探索电动与混动技术。</p>
-                    <div class="news-meta">
-                        <span>2025-05-30</span>
-                        <span class="read-more">阅读全文 →</span>
-                    </div>
-                </div>
-            </a>
-            
-            <a href="https://news.qq.com/rain/a/20251217A05SMC00" target="_blank" class="news-card">
-                <div class="news-header">
-                    <span class="news-source">腾讯新闻</span>
-                    <h3 class="news-title">川崎新的混动专利要搞一个大踏板？</h3>
-                </div>
-                <div class="news-body">
-                    <p class="news-summary">川崎在忍者7混合动力摩托车上不断开发实施新的技术，探索可以开发的更多车型。混动车型对于摩托车这种体积有限的交通工具来说是个不小的挑战，因为不光有内燃机系统，还有电池及电机系统。</p>
-                    <div class="news-meta">
-                        <span>2025-12-17</span>
-                        <span class="read-more">阅读全文 →</span>
-                    </div>
-                </div>
-            </a>
-            
-            <a href="https://youjia.baidu.com/view/articleDetail/9543397806780472608" target="_blank" class="news-card">
-                <div class="news-header">
-                    <span class="news-source">有驾</span>
-                    <h3 class="news-title">本田突然亮出"屠龙刀"，日系摩托的"内燃机黄昏"还是"绝地反击"？</h3>
-                </div>
-                <div class="news-body">
-                    <p class="news-summary">汽车上的i-MMD混动系统名声在外，摩托车上为什么不能有？是不是可以搞个低转用电、高转用油的"性能混动跑车"？或者搞个增程式的"长途穿越ADV"，彻底解决续航焦虑？</p>
-                    <div class="news-meta">
-                        <span>2025年</span>
-                        <span class="read-more">阅读全文 →</span>
-                    </div>
-                </div>
-            </a>
-            
-            <a href="https://cj.sina.cn/articles/view/1134062635/43986c2b00101cg9c" target="_blank" class="news-card">
+            <a href="https://finance.sina.cn/stock/jdts/2026-03-09/detail-inhqknrq6975210.d.html" target="_blank" class="news-card">
                 <div class="news-header">
                     <span class="news-source">新浪财经</span>
-                    <h3 class="news-title">雅马哈在摩托车混动技术方面有新突破</h3>
+                    <h3 class="news-title">全球AI眼镜出货量达870万台，同比增长322%</h3>
                 </div>
                 <div class="news-body">
-                    <p class="news-summary">早在第一波电动化计划中，雅马哈就曾推出针对中型踏板所设计的串联并联混合（SPHEV）技术。这次针对大排量摩托车推出的PHEV技术，则是进一步解决纯电动车面临的核心难题。</p>
+                    <p class="news-summary">Omdia最新数据显示，2025年全球AI眼镜出货量达到870万台，同比大幅增长322%，显示出市场对这一新兴AI设备类别的兴趣迅速升温。在全球市场中，Meta仍然占据绝对领先地位，市场份额达85.2%。</p>
                     <div class="news-meta">
-                        <span>2025-04-22</span>
+                        <span>2026-03-09</span>
                         <span class="read-more">阅读全文 →</span>
                     </div>
                 </div>
             </a>
             
-            <a href="https://plus.webike.hk/zh-cn/2025/03/06/yamaha%E3%80%8Csphev%E3%80%8D%E6%B7%B7%E5%90%88%E5%8B%95%E5%8A%9B%E8%BB%8A%E6%AC%BE%E6%9B%9D%E5%85%89%EF%BC%81triple-boost-%E6%8A%80%E8%A1%93%E6%9A%97%E7%A4%BA-mt-09-y-amt-hybrid-%E4%BE%86%E8%A5%B2/" target="_blank" class="news-card">
+            <a href="https://www.news.cn/tech/20260221/275f863e399e4b19b67214e3179ac788/c.html" target="_blank" class="news-card">
                 <div class="news-header">
-                    <span class="news-source">Webike</span>
-                    <h3 class="news-title">Yamaha"SPHEV"混合动力车款曝光！Triple Boost技术暗示</h3>
+                    <span class="news-source">新华网</span>
+                    <h3 class="news-title">2025年中国智能眼镜市场迎来爆发式增长</h3>
                 </div>
                 <div class="news-body">
-                    <p class="news-summary">Yamaha Motor在官方网站上发布了一支名为"电动技术的新挑战"的影片，介绍了一款搭载新技术"SPHEV系统"的全新车款，暗示MT-09 Y-AMT Hybrid即将来袭。</p>
+                    <p class="news-summary">据洛图科技（RUNTO）数据显示，2025年全年中国智能眼镜市场销量（含AR眼镜）达145.4万台，同比增长211%。尽管相较于年出货量动辄上亿的智能手机而言，该市场还相对小众，但其增长态势却不容小觑。</p>
                     <div class="news-meta">
-                        <span>2025-03-06</span>
+                        <span>2026-02-21</span>
                         <span class="read-more">阅读全文 →</span>
                     </div>
                 </div>
             </a>
             
-            <a href="https://www.sohu.com/a/808315411_120152242" target="_blank" class="news-card">
+            <a href="https://view.inews.qq.com/a/20260308A0365N00" target="_blank" class="news-card">
                 <div class="news-header">
-                    <span class="news-source">搜狐网</span>
-                    <h3 class="news-title">比亚迪首款电动摩托车曝光，造四轮的都要开始卷两轮了吗？</h3>
+                    <span class="news-source">腾讯新闻</span>
+                    <h3 class="news-title">雷鸟创新推出全球首款支持eSIM的双目全彩AR眼镜</h3>
                 </div>
                 <div class="news-body">
-                    <p class="news-summary">网络上出现了一张关于比亚迪摩托车的相关专利图。在这张专利图中，除了能看到这辆摩托车的一些外观设计信息以外，还有很重要的一点便是：这是辆电动摩托车。至于是纯电动还是油电混动目前还不得而知。</p>
+                    <p class="news-summary">2026年1月，雷鸟创新推出消费级全球首款支持eSIM功能的双目全彩AR眼镜"雷鸟X3 Pro Project eSIM"，集成eSIM通信模块与4G协议支持，无需绑定手机即可实现独立通话、AI交互等核心功能。</p>
                     <div class="news-meta">
-                        <span>2024-09-12</span>
+                        <span>2026-03-08</span>
                         <span class="read-more">阅读全文 →</span>
                     </div>
                 </div>
             </a>
             
-            <a href="https://www.mtcxx.com/newsdetailapp/15226" target="_blank" class="news-card">
+            <a href="https://www.stcn.com/article/detail/3503952.html" target="_blank" class="news-card">
                 <div class="news-header">
-                    <span class="news-source">摩信网</span>
-                    <h3 class="news-title">美国军用混合动力摩托，有望明年推出</h3>
+                    <span class="news-source">证券时报</span>
+                    <h3 class="news-title">2026年全球智能眼镜出货量预计突破2368.7万台</h3>
                 </div>
                 <div class="news-body">
-                    <p class="news-summary">Logos Technologies计划为SilentHawk配置上一对混合动力电动发动机。由于是混合动力摩托车，其不光可以使用电力驱动也可以使用燃料，而且不挑燃料，可使用标准汽油、柴油，甚至是航空燃料。</p>
+                    <p class="news-summary">2026年，中国智能眼镜市场将迎来规模化的关键转折点，产品形态、交互方式与服务模式都将发生重要变化。2026年全球智能眼镜市场出货量预计将突破2368.7万台，其中中国智能眼镜市场出货量将突破491.5万台。</p>
                     <div class="news-meta">
-                        <span>近期</span>
+                        <span>2026年</span>
                         <span class="read-more">阅读全文 →</span>
                     </div>
                 </div>
             </a>
             
-            <a href="https://www.shenxuanche.com/news/600114" target="_blank" class="news-card">
+            <a href="https://www.rfidworld.com.cn/news/2603_6D3B3B64389AB90F.html" target="_blank" class="news-card">
                 <div class="news-header">
-                    <span class="news-source">神选车</span>
-                    <h3 class="news-title">本田调整电动化策略，油电混动车成主力</h3>
+                    <span class="news-source">RFID世界网</span>
+                    <h3 class="news-title">2025下半年全球智能眼镜出货量同比暴增139%</h3>
                 </div>
                 <div class="news-body">
-                    <p class="news-summary">本田社长三部敏弘公布2025业务策略调整，在市场需求放缓下，将电动化策略着重在油电车。本田下修2030年电动车销售占比30%的目标，转而注重油电车，目标在2030年达成全球销量360万台以上。</p>
+                    <p class="news-summary">Counterpoint Research于2月27日发布的数据显示：2025年下半年，全球智能眼镜出货量同比暴增139%，其中AI智能眼镜以88%的绝对占比，成为该赛道爆发的绝对主导力量。</p>
                     <div class="news-meta">
-                        <span>2025-05-21</span>
+                        <span>2026-03-09</span>
+                        <span class="read-more">阅读全文 →</span>
+                    </div>
+                </div>
+            </a>
+            
+            <a href="https://www.esmchina.com/marketnews/56836.html" target="_blank" class="news-card">
+                <div class="news-header">
+                    <span class="news-source">国际电子商情</span>
+                    <h3 class="news-title">2026年全球AR眼镜出货量将跃升至95万台</h3>
+                </div>
+                <div class="news-body">
+                    <p class="news-summary">TrendForce集邦咨询预估2026年全球AR眼镜出货量将跃升至95万台，年增率为53%。随着AI与AR技术的融合，大厂推波助澜之下，AR眼镜市场正迎来新的增长机遇。</p>
+                    <div class="news-meta">
+                        <span>2026-02-02</span>
+                        <span class="read-more">阅读全文 →</span>
+                    </div>
+                </div>
+            </a>
+            
+            <a href="https://hea.china.com/articles/20260309/202603091821007.html" target="_blank" class="news-card">
+                <div class="news-header">
+                    <span class="news-source">中华网</span>
+                    <h3 class="news-title">AR眼镜和音频眼镜销量同比涨幅分别为83%和135%</h3>
+                </div>
+                <div class="news-body">
+                    <p class="news-summary">按照产品形态和功能划分，AR眼镜、音频眼镜和拍摄眼镜三大细分赛道均呈现快速增长态势，其中AR眼镜和音频眼镜的销量同比涨幅分别为83%和135%，而拍摄眼镜则几乎是从零起步，一举突破到50万台的规模。</p>
+                    <div class="news-meta">
+                        <span>2026-03-09</span>
+                        <span class="read-more">阅读全文 →</span>
+                    </div>
+                </div>
+            </a>
+            
+            <a href="https://news.nweon.com/137821" target="_blank" class="news-card">
+                <div class="news-header">
+                    <span class="news-source">映维网</span>
+                    <h3 class="news-title">苹果AR眼镜预计2026-2027年发布</h3>
+                </div>
+                <div class="news-body">
+                    <p class="news-summary">首款预计于2026年发布，可能采用轻量化无屏设计，侧重AI功能、音频与摄影；第二款则可能于2027年作为进阶版推出，或将配备提供视觉叠加效果的AR显示屏。苹果正在加速布局AR眼镜市场。</p>
+                    <div class="news-meta">
+                        <span>2026-01-30</span>
                         <span class="read-more">阅读全文 →</span>
                     </div>
                 </div>
@@ -309,18 +359,20 @@
         </div>
         
         <div class="highlight-section">
-            <h2>🔧 技术特点与趋势</h2>
+            <h2>🔮 技术趋势与展望</h2>
             <div class="highlight-content">
                 <ul>
-                    <li><strong>混动架构多样化：</strong>摩托车混动主要分为并联（如川崎，强调动力的辅助提升）与串并联（如雅马哈，追求能耗优化）两种路线</li>
-                    <li><strong>性能提升：</strong>混动系统在保持内燃机高转速动力的同时，补充了低速转矩，并且在噪音和能耗方面有显著改善</li>
-                    <li><strong>核心挑战：</strong>电动机与动力电池增加了整车重量与制造成本，使得紧凑型结构设计和轻量化材料的应用成为当前研发的瓶颈</li>
+                    <li><strong>AI深度融合：</strong>AI智能眼镜以88%的占比成为市场主导力量，语音交互、实时翻译、智能助手成为标配</li>
+                    <li><strong>独立通信：</strong>eSIM技术的引入使AR眼镜摆脱手机依赖，实现独立通话和联网</li>
+                    <li><strong>显示技术：</strong>双目全彩显示、光波导技术逐渐成熟，用户体验持续提升</li>
+                    <li><strong>轻量化设计：</strong>产品向日常佩戴的轻量化方向发展，更接近普通眼镜形态</li>
+                    <li><strong>生态构建：</strong>内容生态和应用场景快速扩展，从娱乐向办公、教育、医疗等领域渗透</li>
                 </ul>
             </div>
         </div>
         
         <footer>
-            <p>数据来源：NewsData.io、GNews、Google Search</p>
+            <p>数据来源：Omdia、洛图科技、Counterpoint Research、TrendForce</p>
             <p style="margin-top: 10px;">最后更新：2026年3月9日</p>
         </footer>
     </div>
